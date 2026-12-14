@@ -1,0 +1,22 @@
+# Dữ liệu sinh ra khi chạy
+*.db
+*.sqlite
+ollama.log
+
+# Biến môi trường / key
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
